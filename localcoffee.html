@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Local Coffee Shop</title>
+        <link rel="stylesheet" href="localcoffee.css">
+    </head>
+    <body>
+        <header class="hero">
+            <div class="name">
+                <h1 class="name">LOCAL COFFEE</h1>
+            </div>
+            <div class="vibe">
+               <h1>Explore the vibe</h1>
+               <nav class="nav">
+                  <a class="nav-link" href="#">About</a>
+                  <a class="nav-link" href="#">Menu</a>
+                  <a class="nav-link" href="#">Contact</a>
+                  <a class="nav-link" href="#">More</a>
+               </nav>
+            </div>
+        </header>
+        <section id="promotion">
+            <h2>Promotion</h2>
+            <p class="fresh">Fresh deals from our counter to your cup</p>
+            <div class="banner">
+                <div><strong>Weekend Special: LocalCoffee at 30% off</strong></div>
+            </div>
+            <div class="grid">
+                <artical class="deal">
+                    <div>
+                        <h3>Buy 1 Get 1 Free</h3>
+                        <p>Every Monday on any hot series</p>
+                        <span class="tag">Monday</span>
+                    </div>
+                </artical>
+                <artical class="deal">
+                    <div>
+                        <h3>Student Discount</h3>
+                        <p>10% off with valid student card</p>
+                        <span class="tag">Student</span>
+                    </div>
+                </artical>
+                <artical class="deal">
+                    <div>
+                        <h3>Morning combo</h3>
+                        <p>Any coffee plus a pastry for $5</p>
+                        <span class="tag">Before 10 AM</span>
+                    </div>
+                </artical>
+            </div>
+            <div class="row">
+                <div class="box">
+                    <h3>Loyalty Card</h3>
+                    <p class="sub" style="margin-bottom:0">Tap a cup to add a stamp. The 10th coffee is free!</p>
+                    <div class="stamps" id="stamps"></div>
+                    <div class="msg" id="stampMsg"></div>
+                </div>
+                <div class="box">
+                    <h3>Promo Code</h3>
+                    <label for="code">Have a code? Try COFFEE10</label>
+                    <input id="code" placeholder="Enter code">
+                    <button class="cta" id="applyCode" type="button">Apply</button>
+                    <div class="msg" id="codeMsg"></div>
+                </div>
+            </div>
+        </section>
+        <section  id="contact">
+            <h2>Contact Us</h2>
+            <p>We love to hear from you! Reach out to us through any of the following channels:</p>
+            <div class="row" style="margin-top:0">
+                <div class="box">
+                    <h3>Send a Message</h3>
+                    <label for="name">Name</label>
+                    <input id="name" placeholder="Your name">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="your@example.com">
+                    <label for="reason">Reason</label>
+                    <select id="reason">
+                        <option>Gerneral question</option>
+                        <option>Catering / bulk order</option>
+                        <option>Feedback</option>
+                        <option>Other</option>
+                    </select>
+                    <label for="message">Message</label>
+                    <textarea id="message" row="4" placeholder="Your message"></textarea>
+                    <button class="cta" id="sendMessage" type="button">Send</button>
+                    <div class="msg" id="messageMsg"></div>
+                </div>
+                <div class="box info">
+                    <h3>Visit Us</h3>
+                    <p> 123 Walk Street, Phnom Penh</p>
+                    <p> +855 12 345 678</p>
+                    <p> Localcoffee@gmail.com</p>
+                    <p>Monday - Sunday: 8:00 AM - 8:00 PM<span class="open" id="openHours"></span></p>
+                </div>   
+            </div>
+        </section>
+    </body>
+    <script src="localcoffee.js"></script>
+</html>
